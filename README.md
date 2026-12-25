@@ -53,3 +53,9 @@ Desarrollado por **Vincular Business** · (387) 448-4132 · vincularbusiness@gma
 
 ## V27.98 (24/12/2026)
 - Al marcar un artículo pasa siempre directo a la cantidad; menú que se pliega, barra superior pareja y «Comprar con el celular» en «Productos y stock». No se quitó ninguna pantalla. El asistente inteligente viene incluido pero apagado: es del plan VB Total y este sistema está en Pro. Al pasar de plan se habilita en la pantalla «Módulos».
+
+## Control de caja (25/12/2026)
+- Cierre ciego: quien atiende cuenta y entrega la caja sin ver ventas ni lo esperado (un solo recuento); el dueño o el encargado la revisa y la sella en «Control de caja».
+- Queda registro de lo que se quita de un ticket, los tickets borrados, los descartados en pausa y lo que quedó cargado al cerrar el sistema, con un resumen por empleado.
+- Rebajas grandes con permiso del encargado, conteo del día y pérdidas del mes. Se ajusta en Control de caja → Ajustes; se apaga en Módulos.
+
