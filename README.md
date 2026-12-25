@@ -52,4 +52,4 @@ Fuente: `fuente/modulos/capas/distcli/` (capa del cliente) sobre el núcleo de A
 Desarrollado por **Vincular Business** · (387) 448-4132 · vincularbusiness@gmail.com
 
 ## V27.98 (24/12/2026)
-- Al marcar un artículo pasa siempre directo a la cantidad; menú que se pliega, barra superior pareja, asistente y «Comprar con el celular» en «Productos y stock». No se quitó ninguna pantalla.
+- Al marcar un artículo pasa siempre directo a la cantidad; menú que se pliega, barra superior pareja y «Comprar con el celular» en «Productos y stock». No se quitó ninguna pantalla. El asistente inteligente viene incluido pero apagado (plan Pro): se prende desde Configuración → Funciones.
